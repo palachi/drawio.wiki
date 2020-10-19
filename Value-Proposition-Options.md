@@ -1,4 +1,4 @@
-Possible [AWS Tutorial](https://www.youtube.com/watch?v=XZbvQWkpJTI)Value propositions
+Possible Value propositions
 
 1) Cloud simulation
 * Option 1: Deployment simulation
@@ -22,9 +22,7 @@ Possible [AWS Tutorial](https://www.youtube.com/watch?v=XZbvQWkpJTI)Value propos
     1. Calculate potential maintenance cost
 4. Create deployment scrips with AWS CloudFormation
 
-https://www.youtube.com/watch?v=XZbvQWkpJTI
-
-￼
+[Introduction to AWS Services](https://www.youtube.com/watch?v=Z3SYDTMP3ME)
 
 3) Multi-views/discipline design of  cloud application
 * Provide dedicated views and services for developing cloud application
@@ -32,8 +30,7 @@ https://www.youtube.com/watch?v=XZbvQWkpJTI
 * Smart services: Check model, Recommendations, Completeness analysis
 * Maintaining IP mapping in networking is a hard work - modeling can do this automatically
 
-Networking Example
-￼
+[Introduction to AWS Networking](https://www.youtube.com/watch?v=XZbvQWkpJTI)
 
 
 4) Compliance readiness
